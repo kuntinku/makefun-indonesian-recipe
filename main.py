@@ -30,6 +30,8 @@ ENTRY = (
 )
 
 # The competition gates entry.txt at 1-1000 characters (text + newline).
+# Enforced here so an over-long recipe fails loudly at build time,
+# not silently on the server.
 MAX_CHARS = 1000
 
 
